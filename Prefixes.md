@@ -7,7 +7,7 @@ logger.setPrefix("This is a prefix: ");
 ```
 Every time you call a log function, it will print that prefix.
 
-Prefixes are unable to use [parameters](https://github.com/youngbrycecode/DebugLogger/Parameters), but they can use [variables](https://github.com/youngbrycecode/DebugLogger/wiki/Variables). They can use both internal and external variables as well as [sub-formats](https://github.com/youngbrycecode/DebugLogger/wiki/Subformat):
+Prefixes are unable to use [parameters](https://github.com/youngbrycecode/DebugLogger/Parameters), but they can use [variables](https://github.com/youngbrycecode/DebugLogger/wiki/Variables). They can use both internal and external variables as well as [sub-formats](https://github.com/youngbrycecode/DebugLogger/wiki/Subformats):
 
 Example of using variables:
 ```
