@@ -9,11 +9,11 @@
 
 [External Buffers](https://github.com/youngbrycecode/DebugLogger/wiki/External-Buffers)
 
-[Prefixes]( [Levels](https://github.com/youngbrycecode/DebugLogger/wiki/Prefixes)
+[Prefixes](https://github.com/youngbrycecode/DebugLogger/wiki/Prefixes)
 
-[Parameters]( [Levels](https://github.com/youngbrycecode/DebugLogger/wiki/Parameters)
+[Parameters](https://github.com/youngbrycecode/DebugLogger/wiki/Parameters)
 
-[Variables]( [Levels](https://github.com/youngbrycecode/DebugLogger/wiki/Variables)
+[Variables](https://github.com/youngbrycecode/DebugLogger/wiki/Variables)
 
 [Formatting](https://github.com/youngbrycecode/DebugLogger/wiki/Formatting)
 
